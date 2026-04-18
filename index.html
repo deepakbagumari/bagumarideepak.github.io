@@ -216,9 +216,25 @@
     opacity: 0;
     animation: fadeUp 0.7s forwards;
   }
-  .hero-name .w1 { animation-delay: 0.5s; color: var(--text); }
-  .hero-name .w2 { animation-delay: 0.65s; color: var(--accent); }
-  .hero-name .w3 { animation-delay: 0.8s; color: var(--text); }
+  .hero-name {
+  font-size: clamp(2.4rem, 6vw, 5.2rem);   /* reduced size */
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+}
+
+/* same color for full name */
+.hero-name .w1,
+.hero-name .w2,
+.hero-name .w3 {
+  color: var(--accent);
+}
+
+.hero-name .w1 { animation-delay: 0.5s; }
+.hero-name .w2 { animation-delay: 0.65s; }
+.hero-name .w3 { animation-delay: 0.8s; }
 
   .hero-title {
     font-family: var(--mono);
@@ -982,54 +998,67 @@
     </div>
   </div>
 </section>
-
 <!-- CERTIFICATIONS -->
 <section id="certifications">
   <p class="section-label">05 / Certifications</p>
   <h2 class="section-title reveal">Credentials</h2>
+
   <div class="certs-grid">
-    <div class="cert-card reveal delay-1">
+
+    <!-- Google GenAI -->
+    <a href="https://www.credly.com/badges/cd86a825-9415-45b6-b702-c4676d0045d4/linked_in_profile" target="_blank" class="cert-card reveal delay-1">
       <div class="cert-icon cert-icon-google">🔵</div>
       <div class="cert-body">
         <p class="cert-org">Google</p>
         <p class="cert-name">Generative AI Leader Certification</p>
       </div>
-    </div>
-    <div class="cert-card reveal delay-2">
+    </a>
+
+    <!-- Databricks -->
+    <a href="https://credentials.databricks.com/0d9a1871-bc31-42a2-9b6f-2b127e9177df" target="_blank" class="cert-card reveal delay-2">
       <div class="cert-icon cert-icon-db">🔴</div>
       <div class="cert-body">
         <p class="cert-org">Databricks</p>
         <p class="cert-name">Certified Generative AI Engineer Associate</p>
       </div>
-    </div>
-    <div class="cert-card reveal delay-3">
+    </a>
+
+    <!-- Microsoft -->
+    <a href="https://learn.microsoft.com/api/credentials/share/en-us/BAGUMARIDEEPAKGOUD-5425/2ACBE32F0E8EB5D6?sharingId=F5D4B964FDC13B11" target="_blank" class="cert-card reveal delay-3">
       <div class="cert-icon cert-icon-ms">🟦</div>
       <div class="cert-body">
         <p class="cert-org">Microsoft</p>
         <p class="cert-name">Azure Fundamentals (AZ-900)</p>
       </div>
-    </div>
-    <div class="cert-card reveal delay-4">
+    </a>
+
+    <!-- Google Data Practitioner -->
+    <a href="https://www.credly.com/badges/e0282da0-4709-48e9-91de-61d9eb20dc15/linked_in_profile" target="_blank" class="cert-card reveal delay-4">
       <div class="cert-icon cert-icon-google">🟢</div>
       <div class="cert-body">
         <p class="cert-org">Google</p>
         <p class="cert-name">Associate Data Practitioner Certification</p>
       </div>
-    </div>
-    <div class="cert-card reveal delay-1">
+    </a>
+
+    <!-- Accenture -->
+    <a href="https://www.credly.com/badges/cd583228-29a3-4781-8822-cdc300d10740/linked_in_profile" target="_blank" class="cert-card reveal delay-1">
       <div class="cert-icon cert-icon-acc">🟣</div>
       <div class="cert-body">
         <p class="cert-org">Accenture</p>
         <p class="cert-name">Reinvention with Agentic AI</p>
       </div>
-    </div>
-    <div class="cert-card reveal delay-2">
+    </a>
+
+    <!-- NPTEL -->
+    <a href="https://nptel.ac.in/noc/E_Certificate/NPTEL23CS15S4472361103039356" target="_blank" class="cert-card reveal delay-2">
       <div class="cert-icon cert-icon-nptel">🟡</div>
       <div class="cert-body">
         <p class="cert-org">NPTEL</p>
         <p class="cert-name">Programming, Data Structures &amp; Algorithms using Python</p>
       </div>
-    </div>
+    </a>
+
   </div>
 </section>
 
